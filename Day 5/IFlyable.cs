@@ -1,1 +1,5 @@
-interface IFlyable { void Fly(); }
+
+interface IFlyable
+{
+    void Fly();
+}
