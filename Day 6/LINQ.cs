@@ -7,6 +7,7 @@ class Program
 {
     static void Main()
     {
+        var result = new Students <List>;
         var studentService = new StudentService();
 
         var filteredStudents = studentService.FilterData();
@@ -33,7 +34,7 @@ public class StudentService
 
     public record CourseEnrollment(int StudentId, string CourseName);
 
-    // Returns all student records
+    Returns all student records;
     public List<Student> GetStudents()
     {
         return new List<Student>
@@ -47,6 +48,10 @@ public class StudentService
             new(7, "Kabir",  "MECH", 22, 7.8)
         };
     }
+
+    // public List<Student> GetStudents(){
+
+    // }
 
     // Returns course enrollment records
     public List<CourseEnrollment> GetCourseEnrollments()
@@ -66,8 +71,12 @@ public class StudentService
     {
         var students = GetStudents();
 
+        // var student = new Student();
+
         var csStudents = students.Where(s => s.Department == "CS");  //get Type IEnumerable
 
-        return csStudents.ToList(); 
+        // var firstStudent = students.First(s => s.Department == "CS");
+
+        return firstStudent.ToList(); 
     }
 }

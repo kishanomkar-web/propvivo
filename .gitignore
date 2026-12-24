@@ -4,3 +4,10 @@ bin/
 obj/
 *.user
 *.suo
+# SQLite database and temporary files
+*.db
+*.db-shm
+*.db-wal
+
+# Executables
+*.exe
